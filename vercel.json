@@ -1,0 +1,21 @@
+{
+    "cleanUrls": true,
+    "redirects": [
+        {
+            "source": "/blog",
+            "destination": "/#writing",
+            "permanent": false
+        }
+    ],
+    "headers": [
+        {
+            "source": "/assets/(.*)",
+            "headers": [
+                {
+                    "key": "Cache-Control",
+                    "value": "public, max-age=86400"
+                }
+            ]
+        }
+    ]
+}
